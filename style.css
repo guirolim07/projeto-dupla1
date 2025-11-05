@@ -1,0 +1,106 @@
+body{
+    height: 100vh;
+    background-image: url(./image\ 1.png);
+    background-size: cover;
+}
+
+.card1 img{
+    transform: translate(920px, 575px);
+    width: 380px;
+    height: 456px;
+}
+
+.card2 img{
+    transform: translate(1340px, 85px);
+    width: 380px;
+    height: 456px;
+}
+
+.card3 img{
+    transform: translate(1750px, -390px);
+    height: 450px;
+    width: 170px;
+}
+
+.world h1{
+    font-size: 95px;
+    transform: translate(80px, -960px);
+    color: white;
+    font-family: "Odor Mean Chey", serif;
+    font-style: normal;
+    letter-spacing: 3px;
+    font-weight: 400;
+    }
+
+.text h3{
+    font-family: "Inter", sans-serif;
+    transform: translate(110px, -980px);
+    color: white;
+    font-weight: 431;
+
+}
+
+/* .home h3{
+    font-size: 20px;
+    transform: translate(595px, 87px);
+    color: #FFBC00;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    letter-spacing: 2px;
+}
+
+.home img{
+    width: 60px;
+    height: 3px;
+    transform: translate(595px, 80px);
+}
+
+.destinos{
+    font-size: 30px;
+    color: white;
+    transform: translate(700px, 70px);
+
+}
+
+.card1 img{
+    transform: translate(920px, -575px);
+    width: 380px;
+    height: 456px;
+
+}
+
+.card1 p{
+    transform: translate(740px, -490px);
+    color: white;
+    font-size: 23px;
+}
+
+.card2 img{
+    transform: translate(1320px, -1090px);
+    width: 380px;
+    height: 456px;
+}
+
+.card3 img{
+    transform: translate(1720px, -1570px);
+    width: 200px;
+    height: 456px;
+}
+
+.world h1{
+    font-size: 95px;
+    transform: translate(40px, -2130px);
+    color: white;
+    font-family: "Odor Mean Chey", serif;
+    font-style: normal;
+    letter-spacing: 3px;
+    font-weight: 400;
+    
+    }
+
+.text h{
+    font-family: "Inter", sans-serif;
+    transform: translate(40px, -2100px);
+    color: white;
+    font-weight: 431;
+
+} */
